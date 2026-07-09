@@ -1,0 +1,140 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: navy;
+  color: white;
+  padding: 15px 30px;
+}
+
+.logo {
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+button {
+  background: orange;
+  color: black;
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: gold;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: lightblue;
+}
+
+.section {
+  padding: 50px 30px;
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card,
+.project-card {
+  background: white;
+  padding: 25px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 10px gray;
+}
+
+.project-card a {
+  color: navy;
+  font-weight: bold;
+}
+
+.footer {
+  text-align: center;
+  background: navy;
+  color: white;
+  padding: 20px;
+}
+
+/* Dark mode */
+.dark {
+  background-color: #111;
+  color: white;
+}
+
+.dark .hero {
+  background-color: #333;
+}
+
+.dark .card,
+.dark .project-card {
+  background-color: #222;
+  color: white;
+}
+
+.dark .project-card a {
+  color: orange;
+}
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover; /* Prevents distortion */
+    border: 3px solid #ffffff; /* Optional border */
+}
+.mission-card {
+        max-width: 600px;
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 32px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .mission-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    .mission-card h2 {
+        color: #1f2937;
+        margin-bottom: 16px;
+        font-size: 2rem;
+    }
+
+    .mission-card p {
+        color: #4b5563;
+        line-height: 1.7;
+        font-size: 1.1rem;
+        margin: 0;
+    }
+
+    .mission-icon {
+        font-size: 3rem;
+        margin-bottom: 16px;
+    }
